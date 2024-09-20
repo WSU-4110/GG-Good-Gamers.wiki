@@ -3,26 +3,26 @@ Meeting 1: Geting to know the Group
 - Time: 3:00pm - 4:00pm
 - Place: Discord
 - Topic: Getting to know the team and topic better, deiciding technology stack. Presnetation 1 was a topic of disscussion, we finished presentation 1 before we left that meeting. We also shared our schedules so we can meet consistanly. 
-- Participants: Everyone
+- Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 _______________________________________________________
 Meeting 2: Presentaion 1
 - Date: 9/17
 - Time: 11:00am - 1:00pm
 - Place: Wayne State Student Libary (UGL)
 - Topic: A lot of theoretical discussion of the different features we would like to add. There also was a talk about what everyone has done in the past, what works, what doesn't. There are many requirements that we don't know if we will implement because this is a new challenge for us but we are optimistic. 
-- Participants: Everyone
+- Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 _______________________________________________________
 Meeting 3: SRS Assignment p1
 - Date: 9/19
 - Time: 7:30pm - 9:00pm
 - Place: Prenis Building (Main Campus)
 - Topic: A meeting was missed so we rescheduled and made our new meeting times permeate. Brainstormed functional non functional requirements for our assignment. There was some confusion on how the app would look and how would everything come thogether, we also did not finish the assignment so we had to set another meeting for tomorrow. 
-- Participants: Everyone
+- Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 _______________________________________________________
 - Meeting 4: SRS Assignment p2
 - Date: 9/20
 - Time: 4:00pm - 5:00pm
 - Place: Discord
 - Topic: There was a discussion about the use of an API vs having our own database of games. We finished our SRS, this is the main goal of the meeting. We also made this page during this meeting. Lastly we talked about our stack again 
-Participants: Everyone
+Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 _______________________________________________________
