@@ -21,7 +21,7 @@ Meeting 3: SRS Assignment p1
 _______________________________________________________
 - Meeting 4: SRS Assignment p2
 - Date: 9/20
-- Time: 4:00pm - 5:00pm
+- Time: 4:00pm - 5:30pm
 - Place: Discord
 - Topic: There was a discussion about the use of an API vs having our own database of games. We finished our SRS, this is the main goal of the meeting. We also made this page during this meeting. Lastly we talked about our stack again 
 Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
