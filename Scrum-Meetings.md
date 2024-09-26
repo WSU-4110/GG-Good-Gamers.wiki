@@ -10,7 +10,7 @@ Meeting 2: Presentaion 1
 - Time: 11:00am - 1:00pm
 - Place: Wayne State Student Libary (UGL)
 - Topic: A lot of theoretical discussion of the different features we would like to add. There also was a talk about what everyone has done in the past, what works, what doesn't. There are many requirements that we don't know if we will implement because this is a new challenge for us but we are optimistic. 
-- Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
+- Participants: Mohammed Almasmari, Cooper Teets
 _______________________________________________________
 Meeting 3: SRS Assignment p1
 - Date: 9/19
@@ -24,5 +24,19 @@ _______________________________________________________
 - Time: 4:00pm - 5:30pm
 - Place: Discord
 - Topic: There was a discussion about the use of an API vs having our own database of games. We finished our SRS, this is the main goal of the meeting. We also made this page during this meeting. Lastly we talked about our stack again 
-Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
+-Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 _______________________________________________________
+- Meeting 5: UML p1
+- Date: 9/24
+- Time: 11:15am - 11:45 am
+- Place: State Hall (level 3)
+- Topic: We got started on our UML assignment this was the sole topic of discussion
+- Participants: Cooper Teets, Mohammed Al-Musawi
+________________________________________________________
+- Meeting 6: UML p2
+- Date: 9/26
+- Time: 7:00 - 8:00
+- Place: Prentis Building (Main Campus)
+- Topic: We briefly discussed who would be taking what task but nothing will be set in stone until tomorrow. 
+We collaborated on the UML assignment.
+- Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
