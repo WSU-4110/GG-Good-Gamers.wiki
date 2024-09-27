@@ -28,14 +28,14 @@ _______________________________________________________
 _______________________________________________________
 - Meeting 5: UML p1
 - Date: 9/24
-- Time: 11:15am - 11:45 am
+- Time: 11:15am - 11:45am
 - Place: State Hall (level 3)
 - Topic: We got started on our UML assignment this was the sole topic of discussion
 - Participants: Cooper Teets, Mohammed Al-Musawi
 ________________________________________________________
 - Meeting 6: UML p2
 - Date: 9/26
-- Time: 7:00 - 8:00
+- Time: 7:00pm - 8:00pm
 - Place: Prentis Building (Main Campus)
 - Topic: We briefly discussed who would be taking what task but nothing will be set in stone until tomorrow. 
 We collaborated on the UML assignment.
@@ -43,7 +43,7 @@ We collaborated on the UML assignment.
 ________________________________________________________
 - Meeting 6: UML p3
 - Date: 9/27
-- Time: 4:00 - 6:00
+- Time: 4:00pm - 6:00pm
 - Place: Discord
 - Topic: We finished the UML assignment part one and got our stories for part 2 pciked out. Everyone is aware of everyones story
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
