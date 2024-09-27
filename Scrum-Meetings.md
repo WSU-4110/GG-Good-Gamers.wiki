@@ -19,21 +19,21 @@ Meeting 3: SRS Assignment p1
 - Topic: A meeting was missed so we rescheduled and made our new meeting times permeate. Brainstormed functional non functional requirements for our assignment. There was some confusion on how the app would look and how would everything come thogether, we also did not finish the assignment so we had to set another meeting for tomorrow. 
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 _______________________________________________________
-- Meeting 4: SRS Assignment p2
+Meeting 4: SRS Assignment p2
 - Date: 9/20
 - Time: 4:00pm - 5:30pm
 - Place: Discord
 - Topic: There was a discussion about the use of an API vs having our own database of games. We finished our SRS, this is the main goal of the meeting. We also made this page during this meeting. Lastly we talked about our stack again 
 -Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 _______________________________________________________
-- Meeting 5: UML p1
+Meeting 5: UML p1
 - Date: 9/24
 - Time: 11:15am - 11:45am
 - Place: State Hall (level 3)
 - Topic: We got started on our UML assignment this was the sole topic of discussion
 - Participants: Cooper Teets, Mohammed Al-Musawi
 ________________________________________________________
-- Meeting 6: UML p2
+Meeting 6: UML p2
 - Date: 9/26
 - Time: 7:00pm - 8:00pm
 - Place: Prentis Building (Main Campus)
@@ -41,7 +41,7 @@ ________________________________________________________
 We collaborated on the UML assignment.
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 ________________________________________________________
-- Meeting 6: UML p3
+Meeting 6: UML p3
 - Date: 9/27
 - Time: 4:00pm - 6:00pm
 - Place: Discord
