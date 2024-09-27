@@ -40,3 +40,10 @@ ________________________________________________________
 - Topic: We briefly discussed who would be taking what task but nothing will be set in stone until tomorrow. 
 We collaborated on the UML assignment.
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
+________________________________________________________
+- Meeting 6: UML p3
+- Date: 9/27
+- Time: 4:00 - 6:00
+- Place: Discord
+- Topic: We finished the UML assignment part one and got our stories for part 2 pciked out. Everyone is aware of everyones story
+- Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
