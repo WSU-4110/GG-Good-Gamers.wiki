@@ -41,7 +41,7 @@ Meeting 6: UML p2
 We collaborated on the UML assignment.
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 ________________________________________________________
-Meeting 6: UML p3
+Meeting 7: UML p3
 - Date: 9/27
 - Time: 4:00pm - 6:00pm
 - Place: Discord
