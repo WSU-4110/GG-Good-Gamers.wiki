@@ -47,3 +47,18 @@ Meeting 7: UML p3
 - Place: Discord
 - Topic: We finished the UML assignment part one and got our stories for part 2 pciked out. Everyone is aware of everyones story
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
+________________________________________________________
+Meeting 8: UML p4
+- Date: 10/01
+- Time: 11:15pm - 11:45pm
+- Place: State Hall (Main Campus)
+- Topic: The coding environment had been set up the night before and we helped each other though the process of launching the application and working on it 
+- Participants: Shah Daniyal Quadri, Mohammed Al-Musawi, Cooper Teets
+________________________________________________________
+Meeting 9: Development QnA
+- Date: 10/02
+- Time: 9:00pm - 11:00pm
+- Place: Discord
+- Topic: There were still questions about the environment and we helped each other through it. After that we showed off what we were working on this week. We also discussed architecture and possible ways of integration
+- Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
+________________________________________________________
