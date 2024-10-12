@@ -1,39 +1,39 @@
-Meeting 1: Geting to know the Group
+### Meeting 1: Geting to know the Group
 - Date: 9/11
 - Time: 3:00pm - 4:00pm
 - Place: Discord
 - Topic: Getting to know the team and topic better, deiciding technology stack. Presnetation 1 was a topic of disscussion, we finished presentation 1 before we left that meeting. We also shared our schedules so we can meet consistanly. 
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 _______________________________________________________
-Meeting 2: Presentaion 1
+### Meeting 2: Presentaion 1
 - Date: 9/17
 - Time: 11:00am - 1:00pm
 - Place: Wayne State Student Libary (UGL)
 - Topic: A lot of theoretical discussion of the different features we would like to add. There also was a talk about what everyone has done in the past, what works, what doesn't. There are many requirements that we don't know if we will implement because this is a new challenge for us but we are optimistic. 
 - Participants: Mohammed Almasmari, Cooper Teets
 _______________________________________________________
-Meeting 3: SRS Assignment p1
+### Meeting 3: SRS Assignment p1
 - Date: 9/19
 - Time: 7:30pm - 9:00pm
 - Place: Prenis Building (Main Campus)
 - Topic: A meeting was missed so we rescheduled and made our new meeting times permeate. Brainstormed functional non functional requirements for our assignment. There was some confusion on how the app would look and how would everything come thogether, we also did not finish the assignment so we had to set another meeting for tomorrow. 
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 _______________________________________________________
-Meeting 4: SRS Assignment p2
+### Meeting 4: SRS Assignment p2
 - Date: 9/20
 - Time: 4:00pm - 5:30pm
 - Place: Discord
 - Topic: There was a discussion about the use of an API vs having our own database of games. We finished our SRS, this is the main goal of the meeting. We also made this page during this meeting. Lastly we talked about our stack again 
 -Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 _______________________________________________________
-Meeting 5: UML p1
+### Meeting 5: UML p1
 - Date: 9/24
 - Time: 11:15am - 11:45am
 - Place: State Hall (level 3)
 - Topic: We got started on our UML assignment this was the sole topic of discussion
 - Participants: Cooper Teets, Mohammed Al-Musawi
 ________________________________________________________
-Meeting 6: UML p2
+### Meeting 6: UML p2
 - Date: 9/26
 - Time: 7:00pm - 8:00pm
 - Place: Prentis Building (Main Campus)
@@ -41,28 +41,28 @@ Meeting 6: UML p2
 We collaborated on the UML assignment.
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 ________________________________________________________
-Meeting 7: UML p3
+### Meeting 7: UML p3
 - Date: 9/27
 - Time: 4:00pm - 6:00pm
 - Place: Discord
 - Topic: We finished the UML assignment part one and got our stories for part 2 pciked out. Everyone is aware of everyones story
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 ________________________________________________________
-Meeting 8: UML p4
+### Meeting 8: UML p4
 - Date: 10/01
 - Time: 11:15pm - 11:45pm
 - Place: State Hall (Main Campus)
 - Topic: The coding environment had been set up the night before and we helped each other though the process of launching the application and working on it 
 - Participants: Shah Daniyal Quadri, Mohammed Al-Musawi, Cooper Teets
 ________________________________________________________
-Meeting 9: Development QnA
+### Meeting 9: Development QnA
 - Date: 10/02
 - Time: 9:00pm - 11:00pm
 - Place: Discord
 - Topic: There were still questions about the environment and we helped each other through it. After that we showed off what we were working on this week. We also discussed architecture and possible ways of integration
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 ________________________________________________________
-Meeting 10: Development QnA & Midterm Review
+### Meeting 10: Development QnA & Midterm Review
 - Date: 10/04
 - Time: 4:00pm - 6:00pm
 - Place: Discord
