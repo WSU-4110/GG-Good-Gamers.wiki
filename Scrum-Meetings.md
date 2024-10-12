@@ -62,3 +62,10 @@ Meeting 9: Development QnA
 - Topic: There were still questions about the environment and we helped each other through it. After that we showed off what we were working on this week. We also discussed architecture and possible ways of integration
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari, Cooper Teets
 ________________________________________________________
+Meeting 10: Development QnA & Midterm Review
+- Date: 10/04
+- Time: 4:00pm - 6:00pm
+- Place: Discord
+- Topic: We discussed how we can improve the login, lounges, proflie, search, and settings pages. We have set up firebase and we registered our devs so we can now log into our application. There was an emphasis on reusability and we went back through our code to see if we could spot anything that could be "cleaned up". Lastly, we all picked a new issue to work on
+- Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
+________________________________________________________
