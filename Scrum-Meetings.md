@@ -69,3 +69,10 @@ ________________________________________________________
 - Topic: We discussed how we can improve the login, lounges, proflie, search, and settings pages. We have set up firebase and we registered our devs so we can now log into our application. There was an emphasis on reusability and we went back through our code to see if we could spot anything that could be "cleaned up". Lastly, we all picked a new issue to work on
 - Participants: Abrar Mohammed, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
+### Meeting 11: Development QnA
+- Date: 10/17
+- Time: 7:00pm - 8:00pm
+- Place: Discord
+- Topic: We assigned new jobs to everyone, Cooper: Database management; Mohammed Al-Musawi: User login, finish database setup; Mohamed Almasmari: Create "History" page; Daniyal: Compontization of methods and optimize code
+- Participants: Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
+________________________________________________________
