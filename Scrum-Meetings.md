@@ -76,3 +76,9 @@ ________________________________________________________
 - Topic: We assigned new jobs to everyone, Cooper: Database management; Mohammed Al-Musawi: User login, finish database setup; Mohamed Almasmari: Create "History" page; Daniyal: Compontization of methods and optimize code
 - Participants: Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
+### Meeting 12: Development QnA
+- Date: 10/18
+- Time: 2:00pm - 3:20pm
+- Place: Discord
+- Topic: Everyone got to work on their tasks, there were a few clarifiying questions that needed to be answered. 
+- Participants: Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
