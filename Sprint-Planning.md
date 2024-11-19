@@ -10,7 +10,7 @@
 - Have place in database for post interaction
 - History page
 # Sprint 3
-###High Priority Functions:
+### High Priority Functions:
 -Remove display name, focus on using username
 -Posting content (text/images)
 -Search page
@@ -19,7 +19,7 @@
 -Settings page
 -Lounges page
 -History page (after posting works completely)
-###Low Priority Functions:
+### Low Priority Functions:
 -Sign up feature
 -Banning
 -Posting videos
