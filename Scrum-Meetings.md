@@ -74,46 +74,46 @@ ________________________________________________________
 - Time: 7:00pm - 8:00pm
 - Place: Discord
 - Topic: We assigned new jobs to everyone, Cooper: Database management; Mohammed Al-Musawi: User login, finish database setup; Mohamed Almasmari: Create "History" page; Daniyal: Compontization of methods and optimize code
-- Participants: Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
+- Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
 ### Meeting 12: Development QnA
 - Date: 10/18
 - Time: 2:00pm - 3:20pm
 - Place: Discord
 - Topic: Everyone got to work on their tasks, there were a few clarifiying questions that needed to be answered. 
-- Participants: Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
+- Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
 ### Meeting 13: Developer Check-in
 - Date: 10/24
 - Time: 7:00 pm - 8:00 pm
 - Place: Discord
 - Topic: We went around and talked about what we have worked on, what we need to work on and if anything is stopping them from working on it. Everyone seems motivated and on task
-- Participants: Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
+- Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
 ### Meeting 14: Developer Check-in
 - Date: 10/31
 - Time: 7:00 pm - 8:00 pm
 - Place: Discord
 - Topic: We went around and talked about what we have worked on, what we need to work on and if anything is stopping them from working on it. Everyone seems motivated and on task
-- Participants: Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
+- Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
 ### Meeting 15: Presentation 3 Preparation
 - Date: 11/07
 - Time: 4:00 pm - 6:00 pm
 - Place: Discord
 - Topic: We prepared our app for presentation and went over what we wanted to talk about.
-- Participants: Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
+- Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
 ### Meeting 16: Developer Check-in
 - Date: 11/14
 - Time: 7:00 pm - 8:00 pm
 - Place: Discord
 - Topic: We went around and talked about what we have worked on, what we need to work on and if anything is stopping them from working on it. We also addressed our goals for next sprint and discussed what would be realistic for the final presentation.
-- Participants: Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
+- Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
 ### Meeting 17:
 - Date: 11/21
 - Time:
 - Place:
 - Topic: 
-- Participants: Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
+- Participants:
