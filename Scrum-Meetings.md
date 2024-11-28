@@ -112,8 +112,8 @@ ________________________________________________________
 - Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
 ### Meeting 17: Going Over Rubric For project
-- Date: 11/27
-- Time: 6:00 - 
+- Date: 11/27 
+- Time: 6:00 pm- 7:15 pm
 - Place: Discord
 - Topic: We made sure everyone is aware of the status of or project and the standard it will be held to. 
 - Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
