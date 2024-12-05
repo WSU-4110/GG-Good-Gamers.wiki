@@ -111,9 +111,9 @@ ________________________________________________________
 - Topic: We went around and talked about what we have worked on, what we need to work on and if anything is stopping them from working on it. We also addressed our goals for next sprint and discussed what would be realistic for the final presentation.
 - Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
-### Meeting 17: Going Over Rubric For project
-- Date: 11/27 
-- Time: 6:00 pm- 7:15 pm
+### Meeting 17: Getting prepared for the presentation
+- Date: 12/05
+- Time: 4:00 pm- 6:15 pm
 - Place: Discord
-- Topic: We made sure everyone is aware of the status of or project and the standard it will be held to. 
+- Topic: 
 - Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
