@@ -115,5 +115,5 @@ ________________________________________________________
 - Date: 12/05
 - Time: 4:00 pm- 6:15 pm
 - Place: Discord
-- Topic: 
+- Topic: We created and reviewed a script for our final presentation. We reviewed the rubric to make sure the github meets all standards. We also made any last minute changes to our project and hosted the website so that you wont need to download anything to open it.
 - Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
