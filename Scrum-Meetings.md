@@ -118,7 +118,7 @@ ________________________________________________________
 - Topic: We created and reviewed a script for our final presentation. We reviewed the rubric to make sure the github meets all standards. We also made any last minute changes to our project and hosted the website so that you wont need to download anything to open it.
 - Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
 ________________________________________________________
-### Meeting 18: Getting prepared for the presentation
+### Meeting 18: Finalize Github Repository
 - Date: 12/09
 - Time: 6:00 pm- 8:45 pm
 - Place: Discord
