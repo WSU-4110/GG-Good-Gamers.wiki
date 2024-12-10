@@ -20,5 +20,11 @@
 - Working consistently
 # Sprint 3
 ### Start
+- Working together on issues/features
+- Schedule working on a feature early in the sprint
 ### Stop
+- Doing work without thinking of asking for help
+- Waiting to end of sprint to finish features
 ### Continue
+- Communicating as we have been
+- Being open about availability
