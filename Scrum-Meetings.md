@@ -120,7 +120,7 @@ ________________________________________________________
 ________________________________________________________
 ### Meeting 18: Finalize Github Repository
 - Date: 12/09
-- Time: 6:00 pm- 8:45 pm
+- Time: 8:00 pm- 9:45 pm
 - Place: Discord
 - Topic: Finalized our Github repository by closing issues, cleaning up wiki, updating README.md, and making sure it meets all rubric standards.
 - Participants: Abrar Mohammed, Cooper Teets, Shah Daniyal Quadri, Mohammed Al-Musawi, Mohamed Almasmari
